@@ -887,6 +887,38 @@ footer{
 #formStatus a{color:inherit}
 #emailBtn:disabled{opacity:.65;cursor:wait}
 
+
+/* COMPANY PROFILE ADDITIONS */
+.brand-logo-img{width:190px;height:auto;max-height:62px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.18))}
+.profile-section{padding:90px 0;background:#fff}
+.profile-section.alt{background:#f1f6fa}
+.profile-section .section-head{margin-bottom:38px}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.profile-card{background:#fff;border:1px solid #e1e9ef;border-radius:18px;padding:25px;box-shadow:0 12px 35px rgba(8,35,62,.06)}
+.profile-card h3{color:#102e4d;margin-bottom:10px;font-size:19px}
+.profile-card p,.profile-card li{color:#526273;line-height:1.7;font-size:14px}
+.profile-card ul{padding-left:18px}
+.profile-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#dce5ed;border-radius:16px;overflow:hidden;margin:30px 0}
+.profile-stat{background:#edf3f8;text-align:center;padding:25px 12px}
+.profile-stat strong{display:block;color:#102e4d;font-size:32px;font-weight:900}
+.profile-stat span{display:block;color:#637486;font-size:12px;margin-top:7px}
+.profile-table-wrap{overflow-x:auto;border-radius:14px;border:1px solid #dce5ed}
+.profile-table{width:100%;border-collapse:collapse;background:#fff;min-width:520px}
+.profile-table th{background:#102e4d;color:#fff;text-align:left;padding:15px;font-size:13px}
+.profile-table td{padding:15px;border-top:1px solid #e2e8ee;color:#45576a;font-size:14px}
+.profile-table tr:nth-child(even){background:#f4f7fa}
+.profile-note{font-size:12px;color:#718096;line-height:1.6;margin-top:14px}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.value-item{padding:20px;border-left:4px solid var(--gold);background:#fff;border-radius:8px}
+.value-item strong{display:block;color:#102e4d;margin-bottom:6px}
+.value-item span{color:#627184;font-size:13px;line-height:1.6}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step-card{padding:22px;border-radius:16px;background:#fff;border:1px solid #e2eaf0}
+.step-card b{color:#d99a00;font-size:13px;letter-spacing:1px}
+.step-card h3{color:#102e4d;margin:8px 0}
+@media(max-width:800px){.brand-logo-img{width:145px}.profile-grid,.value-grid,.steps-grid{grid-template-columns:1fr 1fr}.profile-stats{grid-template-columns:1fr}.profile-stat{padding:18px}}
+@media(max-width:520px){.profile-grid,.value-grid,.steps-grid{grid-template-columns:1fr}.brand-logo-img{width:125px}}
+
 </style>
 </head>
 <body>
@@ -894,14 +926,14 @@ footer{
 <header class="header">
  <div class="container nav">
   <a href="#home" class="brand">
-   <div class="brand-logo">☀️</div>
+   <img class="brand-logo-img" src="assets/patron-logo-transparent.png" alt="Patron Enterprises logo">
    <div class="brand-text"><strong>Patron <span>Enterprises</span></strong><small>SOLAR SUPPLY & INSTALLATION</small></div>
   </a>
   <nav class="nav-links">
-   <a class="active" href="#home">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#process">Our Process</a><a href="#services">Services</a><a href="#contact">Contact</a>
+   <a class="active" href="#home">Home</a><a href="#company">Company</a><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#delivery">Process</a><a href="#contact">Contact</a>
   </nav>
   <div class="header-contact">
-   <a class="phone" href="tel:+92 332 4556728">📞 +92 332 4556728<small>Call Us</small></a>
+   <a class="phone" href="tel:+923324556728">📞 +92 332 4556728<small>Call Us</small></a>
    <a class="quote-top" href="#contact">◉ &nbsp; Get a Quote</a>
   </div>
  </div>
@@ -909,8 +941,8 @@ footer{
 
 
 <div class="mobile-contact-bar">
-  <a href="tel:+92 332 4556728">📞 Call</a>
-  <a href="https://wa.me/92 331 2301047" target="_blank" rel="noopener">◉ WhatsApp</a>
+  <a href="tel:+923324556728">📞 Call</a>
+  <a href="https://wa.me/923312301047" target="_blank" rel="noopener">◉ WhatsApp</a>
   <a href="#contact">☀ Quote</a>
 </div>
 
@@ -997,25 +1029,136 @@ footer{
   <div class="section-head reveal"><div class="kicker">OUR PROCESS</div><h2>Simple From Start to Finish</h2><p>Consultation → System planning → Supply → Professional installation → Support.</p></div>
  </div>
 </section>
+
+<section class="profile-section alt" id="company">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">01 / COMPANY</div><h2>About Patron Enterprises</h2>
+   <p>Patron Enterprises is a Karachi-based solar energy solutions provider established in 2022. We supply solar energy equipment and deliver installation services for residential, commercial, industrial and public-sector environments.</p>
+  </div>
+  <p style="max-width:950px;margin:0 auto;color:#526273;line-height:1.8;text-align:center">Our work helps customers adopt dependable solar power through considered system selection, professional installation and practical support. Every requirement is approached according to the site, energy demand, operating conditions and the customer's objectives.</p>
+  <div class="profile-stats">
+   <div class="profile-stat"><strong>2022</strong><span>Year established</span></div>
+   <div class="profile-stat"><strong>2,358 kW</strong><span>Combined listed solar project capacity</span></div>
+   <div class="profile-stat"><strong>100 kW</strong><span>Listed battery energy storage capacity</span></div>
+  </div>
+ </div>
+</section>
+<section class="profile-section" id="vision">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">02 / WHO WE ARE</div><h2>Our Vision, Mission & Values</h2></div>
+  <div class="profile-grid" style="margin-bottom:28px">
+   <article class="profile-card"><h3>Our Vision</h3><p>To contribute to a cleaner and more energy-resilient future by making practical solar energy solutions accessible to businesses, institutions and households.</p></article>
+   <article class="profile-card"><h3>Our Mission</h3><p>To supply and install reliable solar energy systems that respond to customer requirements, support efficient energy use and encourage the responsible adoption of renewable power.</p></article>
+   <article class="profile-card"><h3>Our Approach</h3><p>We combine suitable technology, clear communication and disciplined project execution—from residential systems to commercial rooftops, industrial solar plants and battery storage.</p></article>
+  </div>
+  <h3 style="color:#102e4d;margin:0 0 18px">Our Core Values</h3>
+  <div class="value-grid">
+   <div class="value-item"><strong>Integrity</strong><span>Transparent communication and responsible business conduct.</span></div>
+   <div class="value-item"><strong>Customer focus</strong><span>Understanding each site's needs and priorities.</span></div>
+   <div class="value-item"><strong>Quality mindset</strong><span>Careful attention to equipment selection and installation.</span></div>
+   <div class="value-item"><strong>Continuous improvement</strong><span>Learning and adapting as solar technology evolves.</span></div>
+   <div class="value-item"><strong>Safety awareness</strong><span>Promoting safe work practices during project delivery.</span></div>
+   <div class="value-item"><strong>Sustainability</strong><span>Supporting cleaner energy choices for the long term.</span></div>
+  </div>
+ </div>
+</section>
+<section class="profile-section alt" id="solutions">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">03 / WHAT WE DO</div><h2>Services & Solar Solutions</h2><p>End-to-end supply, installation, integration and support for a wide range of energy requirements.</p></div>
+  <div class="profile-grid">
+   <article class="profile-card"><h3>Solar Equipment Supply</h3><p>Solar panels, inverters, mounting structures, protection equipment, cables and associated balance-of-system components, subject to project specifications and availability.</p></article>
+   <article class="profile-card"><h3>System Design & Planning</h3><p>Reviewing energy requirements and site conditions to help determine an appropriate system configuration and equipment mix.</p></article>
+   <article class="profile-card"><h3>Installation & Commissioning</h3><p>On-site installation, system integration, checks and commissioning support for residential, commercial and industrial projects.</p></article>
+   <article class="profile-card"><h3>Operation & Maintenance</h3><p>Planned inspection, preventive maintenance and troubleshooting support to help maintain system performance.</p></article>
+   <article class="profile-card"><h3>Battery Energy Storage</h3><p>Integration of battery energy storage systems to support backup, load management and energy-use strategies.</p></article>
+   <article class="profile-card"><h3>Technical Support</h3><p>Practical assistance during project planning, installation and post-installation operation.</p></article>
+  </div>
+  <h3 style="color:#102e4d;margin:42px 0 18px">System Options</h3>
+  <div class="profile-grid">
+   <article class="profile-card"><h3>On-grid Solar</h3><p>Grid-connected systems designed to generate solar power alongside the utility supply.</p></article>
+   <article class="profile-card"><h3>Off-grid Solar</h3><p>Standalone systems for locations where utility-grid access is limited or unavailable, typically supported by energy storage.</p></article>
+   <article class="profile-card"><h3>Hybrid Solar</h3><p>Integrated configurations combining solar generation, grid or generator supply and battery storage.</p></article>
+   <article class="profile-card"><h3>Commercial & Industrial</h3><p>Solutions for offices, factories, warehouses, educational institutions, food businesses and facilities with significant daytime demand.</p></article>
+   <article class="profile-card"><h3>Residential Solar</h3><p>Home systems planned around household consumption, available roof area, backup expectations and budget.</p></article>
+   <article class="profile-card"><h3>Battery Storage (BESS)</h3><p>Battery systems integrated with suitable power conversion and controls for backup and energy management objectives.</p></article>
+  </div>
+ </div>
+</section>
+<section class="profile-section" id="projects">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">04 / SELECTED EXPERIENCE</div><h2>Project Portfolio</h2><p>Project references and capacity figures provided by Patron Enterprises, across industrial, commercial, food and educational environments.</p></div>
+  <div class="profile-table-wrap"><table class="profile-table"><thead><tr><th>Client / Organisation</th><th>Solar Capacity</th><th>Additional System</th></tr></thead><tbody>
+   <tr><td>Pakistan Telecom Cables</td><td>1,500 kW</td><td>—</td></tr>
+   <tr><td>Litech Pakistan</td><td>500 kW</td><td>—</td></tr>
+   <tr><td>Jazaa Foods</td><td>150 kW</td><td>100 kW BESS</td></tr>
+   <tr><td>Iqra Schooling Systems</td><td>110 kW</td><td>—</td></tr>
+   <tr><td>Metropolis Academy Systems</td><td>98 kW</td><td>—</td></tr>
+  </tbody></table></div>
+  <div class="profile-stats">
+   <div class="profile-stat"><strong>2,358 kW</strong><span>Combined listed solar capacity</span></div>
+   <div class="profile-stat"><strong>100 kW</strong><span>Listed battery energy storage capacity</span></div>
+   <div class="profile-stat"><strong>5</strong><span>Listed project references</span></div>
+  </div>
+  <p class="profile-note">Capacity note: The combined solar capacity is calculated from the five listed project figures. The 100 kW BESS at Jazaa Foods is shown separately and is not included in the solar-capacity total. Project capacities are presented as supplied by Patron Enterprises.</p>
+ </div>
+</section>
+<section class="profile-section alt" id="sectors">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">05 / CUSTOMER SECTORS</div><h2>Who We Serve</h2><p>System selection and project scope are shaped around the needs of each site and organisation.</p></div>
+  <div class="profile-grid">
+   <article class="profile-card"><h3>Corporate & Commercial</h3><p>Solar solutions for offices, commercial buildings and businesses seeking to manage energy costs and diversify electricity supply.</p></article>
+   <article class="profile-card"><h3>Industrial & Institutional</h3><p>Project planning and installation for factories, warehouses, educational facilities and sites with operational energy requirements.</p></article>
+   <article class="profile-card"><h3>Residential</h3><p>Solar supply and installation for households, with system configuration based on consumption and site conditions.</p></article>
+  </div>
+  <p style="margin-top:22px;color:#536477;line-height:1.8">Customer environments include corporate offices, industrial facilities, government organisations, education and institutions, food and manufacturing businesses, and residential customers.</p>
+ </div>
+</section>
+<section class="profile-section" id="delivery">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">06 / OUR APPROACH</div><h2>How We Deliver Projects</h2></div>
+  <div class="steps-grid">
+   <article class="step-card"><b>01 / UNDERSTAND</b><h3>Understand</h3><p>Discuss objectives, energy profile, site conditions and project scope.</p></article>
+   <article class="step-card"><b>02 / ASSESS</b><h3>Assess</h3><p>Review site information and identify suitable system options and design considerations.</p></article>
+   <article class="step-card"><b>03 / PROPOSE</b><h3>Propose</h3><p>Present a solution concept, equipment scope and commercial proposal for review.</p></article>
+   <article class="step-card"><b>04 / SUPPLY & INSTALL</b><h3>Supply & Install</h3><p>Coordinate equipment supply and installation in line with the agreed scope.</p></article>
+   <article class="step-card"><b>05 / TEST & HAND OVER</b><h3>Test & Hand Over</h3><p>Carry out relevant checks and commissioning, then hand over system information.</p></article>
+   <article class="step-card"><b>06 / SUPPORT</b><h3>Support</h3><p>Provide maintenance and technical support options based on the agreed service arrangement.</p></article>
+  </div>
+ </div>
+</section>
+<section class="profile-section alt" id="commitment">
+ <div class="container">
+  <div class="section-head reveal"><div class="kicker">07 / OUR COMMITMENT</div><h2>Why Patron Enterprises</h2></div>
+  <div class="profile-grid">
+   <article class="profile-card"><h3>End-to-end service scope</h3><p>From equipment supply to installation, commissioning and maintenance support.</p></article>
+   <article class="profile-card"><h3>Multiple system configurations</h3><p>On-grid, off-grid, hybrid and battery-integrated options for different requirements.</p></article>
+   <article class="profile-card"><h3>Cross-sector project references</h3><p>Listed projects across telecom-related, industrial, food and education environments.</p></article>
+   <article class="profile-card"><h3>Customer-led planning</h3><p>Solutions shaped around site conditions, energy needs and customer objectives.</p></article>
+   <article class="profile-card"><h3>Karachi-based presence</h3><p>A local point of contact for customers in Karachi and project discussions across Pakistan.</p></article>
+   <article class="profile-card"><h3>Renewable energy focus</h3><p>A business dedicated to supporting the adoption of solar power and energy storage.</p></article>
+  </div>
+ </div>
+</section>
+
 </main>
 
 <footer id="process">
  <div class="container">
   <div class="footer-grid">
-   <div><h3>Patron Enterprises ☀</h3><p>Solar supply and installation solutions for homes, businesses and commercial properties.</p></div>
-   <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#process">Our Process</a></div>
-   <div><h3>Contact</h3><a href="tel:+92 332 4556728">📞 Call: +92 332 4556728</a><a href="https://wa.me/+92 331 2301047" target="_blank" rel="noopener">◉ WhatsApp: +92 331 2301047</a><a href="mailto:patronenterprisescompany@gmail.com">patronenterprisescompany@gmail.com</a></div>
+   <div><h3>Patron Enterprises ☀</h3><p>Karachi-based solar energy solutions provider established in 2022. Powering businesses and energizing the future through supply, installation, integration and support.</p></div>
+   <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#solutions">Services & Solutions</a><a href="#company">About Us</a><a href="#projects">Project Portfolio</a><a href="#delivery">Our Process</a></div>
+   <div><h3>Contact</h3><a href="tel:+923324556728">📞 Call: +92 332 4556728</a><a href="https://wa.me/923312301047" target="_blank" rel="noopener">◉ WhatsApp: +92 331 2301047</a><a href="mailto:patronenterprisescompany@gmail.com">patronenterprisescompany@gmail.com</a><span>Karachi, Pakistan</span></div>
   </div>
   <div class="footer-bottom"><span>© 2026 Patron Enterprises. All rights reserved.</span><span>Solar Supply • Installation • Support</span></div>
  </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/+92 331 2301047" target="_blank" rel="noopener">◉</a>
+<a class="float-wa" href="https://wa.me/923312301047" target="_blank" rel="noopener">◉</a>
 
 <script>
 
 
-const whatsappNumber="+92 331 2301047";
+const whatsappNumber="923312301047";
 const form=document.getElementById("quoteForm");
 const status=document.getElementById("formStatus");
 const emailBtn=document.getElementById("emailBtn");
